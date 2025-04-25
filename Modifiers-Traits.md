@@ -3,7 +3,7 @@
 <h2>Original Traits</h2>
 <ul>
 <li>
-<p><strong>Deflection</strong>: Tools will only apply modifier effects to enemies, not their base damage. However, damage from modifiers becomes significantly stronger. Highly effective when combined with <em>Omnipotence</em> or <em>Evolved</em>.</p>
+<p><strong>Deflections</strong>: Tools will only apply modifier effects to enemies, not their base damage. However, damage from modifiers becomes significantly stronger. Highly effective when combined with <em>Omnipotence</em> or <em>Evolved</em>.</p>
 </li>
 <li>
 <p><strong>Sassy</strong>: Attacks always land as critical hits.</p>
