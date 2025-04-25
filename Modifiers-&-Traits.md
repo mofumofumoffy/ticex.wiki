@@ -114,7 +114,7 @@ Soul Speed | 3
 <p><strong>Incomparable</strong>: Tools and armor can be equipped in dedicated <em>Curios</em> slots. Items in these slots are significantly weakened but gain protection against most hostile inventory interactions.</p>
 </li>
 </ul>
-<h2>Integration with Other TiC Addons</h2>
+<h2>Integrations with Other TiC Addons</h2>
 <h3>Tinkers' Things</h3>
 <ul>
 <li>
