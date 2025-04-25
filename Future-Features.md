@@ -14,3 +14,6 @@
 - Farmer's Delight
 - DivineRPG
 - Urushi
+
+## Misc
+- Encyclopedia Pages
