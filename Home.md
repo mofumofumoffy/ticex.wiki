@@ -16,26 +16,6 @@ See the *Future Features* section for upcoming content.
 
 ## Special Thanks  
 - krzj: For creating `zh_cn.json`  
-- Syameimaru Zheng: Supervision  
+- Syameimaru Zheng: Supervision
+- ssakura49: Discussion  
 - Valine3g and Members of his Discord Server: Advice and testing support
-
----
-
-## 特性一覧
-*Modifiers/Traits*セクションに記載しています。
-
-## 基本の進め方
-最初に、Reconstruction Core(ticex:reconstruction_core)を作成してください。そこから、ほとんどのレシピが派生します。詳しくは、JEIなどのレシピ確認modで確認してください。
-
-## 世界観
-特殊な素材Reconstruction Coreは、様々な世界の装備を再構築し、一つに結びつける不思議な力を秘めています。特定のmodの装備と合わせると、装備の本質と反応し、Seram Catalystという特殊な結晶を生み出します。この素材から作られたSeram ToolsやSeram Armorは、あなたに桁違いな力を授けてくれるでしょう...
-
-_このアイデアは、"Neo"という私が好きなゲームの登場キャラクターの能力をオマージュしています。_
-
-## 将来的な要素
-*Future Features*セクションに記載しています。
-
-## スペシャルサンクス
-- krzj: zh_cn.json作成
-- Syameimaru Zheng: 監修
-- Valine3g, and Members of his Discord Server: アドバイス、テスト協力
