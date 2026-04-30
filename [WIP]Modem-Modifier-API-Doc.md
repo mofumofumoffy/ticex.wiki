@@ -73,3 +73,51 @@ You can retrieve these events from your pocket computer through the `os.pullEven
 |getPersistentData|-|string|Retrieves the entity's persistentData.|
 |getProperties|-|table|Retrieves the function that calls the feature from the equipped Tinker tool.|
 |getProps|-|table|An alias for `getProperties`.|
+
+---
+
+## Modifier Props
+
+Currently, the following features are exposed as modifier props:
+
+Incomparable(Resonance Gauntlet)
+|function|args|returns|description|
+|--|--|--|--|
+|shootTool|-|boolean|Shoot one tool in the gauntlet.|
+
+Mekanic(MekaTools Rebirthed)
+|function|args|returns|description|
+|--|--|--|--|
+|getModuleProps|-|table|Returns the current settings of the module within the tool.|
+|setConfigValue|moduleName: string, configName: string, value: number/boolean | boolean | Change the module's mode. |
+
+Omnipotence
+|function|args|returns|description|
+|--|--|--|--|
+|annihilate|-|nil|Performs the same area-of-effect attack as Sword of the Cosmos.|
+
+Over-Casting
+|function|args|returns|description|
+|--|--|--|--|
+|castIronsSpell|slot: number|boolean|Cast a spell in the tinker's tool.|
+
+Psionizing Radiation
+|function|args|returns|description|
+|--|--|--|--|
+|getAutoSpelling|-|boolean|Gets whether automatic casting is enabled or disabled.|
+|setAutoSpelling|enabled: boolean|nil|Sets automatic casting enabled or disabled.|
+|castPsiSpell|-|boolean|Cast currently selected spell in the tinker's tool.|
+
+Reactive
+|function|args|returns|description|
+|--|--|--|--|
+|castArsSpell|-|boolean|Cast embedded spell in the tinker's tool.|
+
+---
+
+## Example
+```lua
+local _, player = os.pullEvent("player_tick")
+local props = player.getProps()
+props.mainhand.annihilate()
+```
