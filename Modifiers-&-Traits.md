@@ -7,6 +7,9 @@
 </li>
 <li>
 <p><strong>Sassy</strong>: Attacks always land as critical hits.</p>
+<p><strong>Afloat</strong>: +5 damage if mounted. The name is taken from the lyrics of the song "SURF WAX AMERICA".</p>
+<p><strong>Dungeon Master</strong>: +5 damage if not in sunlight. The name is taken from the lyrics of the song "IN THE GARAGE".</p>
+<p><strong>Unravel</strong>: Critical hits have a 30% chance of removing armor. The name is taken from the lyrics of the song "Undone-the Sweater song".</p>
 </li>
 <li>
 <p><strong>Rebirth</strong>: Inherits the original abilities of materials transformed into a <em>Seram Catalyst</em>. This is mainly a cosmetic modifier.</p>
@@ -22,13 +25,16 @@
 <p><strong>Unbreakable</strong>: Makes tools unbreakable.</p>
 </li>
 <li>
-<p><strong>Luck X</strong>: Constantly applies both <em>Fortune X</em> and <em>Looting X</em>.</p>
+<p><strong>Luck X</strong>: Constantly applies both <em>Fortune X</em>, <em>Looting X</em> and <em>Lure X</em>.</p>
 </li>
 <li>
-<p><strong>Bedrock Breaker</strong>: Allows breaking of normally indestructible blocks like bedrock. Also enables swords to properly break blocks.</p>
+<p><strong>Bedrock Breaker</strong>: Allows breaking of normally indestructible blocks like bedrock.</p>
 </li>
 <li>
 <p><strong>Transcendental</strong>: Reduces damage taken by 25% per equipped piece.</p>
+</li>
+<li>
+<p><strong>EndestShot</strong>: Once the projectile hits its target, will cause the Endest Pearl black hole to appear at that location.</p>
 </li>
 <li>
 <p><strong>Celestial</strong>: Enables creative flight.</p>
@@ -41,6 +47,15 @@
 </li>
 <li>
 <p><strong>Aftershock</strong>: Deals additional magic damage. The amount scales with the original damage dealt.</p>
+</li>
+<li>
+<p><strong>SkullFire</strong>: Skeletons will now drop wither skeleton skulls.</p>
+</li>
+<li>
+<p><strong>Blazing Flame</strong>: Has the effect of <em>Fire Aspect V.</em></p>
+</li>
+<li>
+<p><strong>Blazing Fortune</strong>: Has the effect of <em>Fortune V</em> and <em>Looting V</em>.</p>
 </li>
 </ul>
 <h3>Mekanism</h3>
@@ -64,19 +79,11 @@
 <h3>SlashBlade:Resharped</h3>
 <ul>
 <li>
-<p><strong>Konpaku</strong>: Allows the following enchantments to be applied to <em>SlashBlade</em>:</p>
+<p><strong>Konpaku</strong>: This enchants <em>SlashBlade</em>. However, the following enchantments CANNOT be applied:</p>
+<p>Sharpness, Smite, Bane of Arthropods, Fire Aspect, Knockback, Looting, Unbreaking, and Mending.</p>
 </li>
-</ul>
 
-Enchantments | Max Level
--- | --
-Fire Protection | 4
-Fall Protection | 4
-Respiration | 3
-Power | 5
-Punch | 2
-Thorns | 3
-Soul Speed | 3
+</ul>
 
 
 <ul>
@@ -96,7 +103,7 @@ Soul Speed | 3
 <p><strong>Override</strong>: Enables enchanting beyond max levels using high-level books. Even more expensive than <em>Overload</em>.</p>
 </li>
 </ul>
-<h3>Create <em>(v6 only, though compatible with v5)</em></h3>
+<h3>Create</h3>
 <ul>
 <li>
 <p><strong>Cardboard</strong>: When applied to all armor pieces, lets the wearer crouch to hide in a cardboard box.</p>
@@ -105,27 +112,38 @@ Soul Speed | 3
 <h3>Iron's Spells n' SpellBook</h3>
 <ul>
 <li>
-<p><strong>Over-Casting</strong>:The mana cost increases, but applies modifiers to certain spells. Can also be used with other TiC add-ons that integrate with <em>Iron’s</em>.</p>
+<p><strong>Over-Casting</strong>:Applies modifiers to certain spells. Can also be used with other TiC add-ons that integrate with <em>Iron’s</em>.</p>
+</li>
+</ul>
+<h3>CC:Tweaked</h3>
+<ul>
+<li>
+<p><strong>modem</strong>: Only be applied to ChestPlates. It allows you to retrieve some information about the player and invoke the functions of some TiCEX modifiers from your computer.</p>
+</li>
+</ul>
+<h3>Botania</h3>
+<ul>
+<li>
+<p><strong>Arhim/Dharok/Guthan/Karil/Torag/Verac's Will</strong>: Their will can be imbued into the helmet. The effect is the same as when it was applied to the Terrasteal Helmet.</p>
+</li>
+</ul>
+<h3>Ars Nouveau</h3>
+<ul>
+<li>
+<p><strong>Reactive</strong>: Modify a Reconstruction Core by engraving spells into them using an enchantment machine. Similar to Reactive enchantments, the engraving will activate under specific conditions. A cooldown is set to prevent excessive entity generation from continuous activation.</p>
+</li>
+<li>
+<p><strong>Alterative</strong>: will be able to apply threads in your armor.The higher your level, the more high-level threads you'll be able to assign.</p>
 </li>
 </ul>
 <h3>Curios</h3>
 <ul>
 <li>
-<p><strong>Incomparable</strong>: Tools and armor can be equipped in dedicated <em>Curios</em> slots. Items in these slots are significantly weakened but gain protection against most hostile inventory interactions.</p>
+<p><strong>Incomparable</strong>: <u>Resonance Gauntlet exclusive</u>. Tools and armor can be equipped in dedicated <em>Curios</em> slots. Items in these slots are significantly weakened but gain protection against most hostile inventory interactions.</p>
 </li>
 </ul>
+
 <h2>Integrations with Other TiC Addons</h2>
-<h3>Tinkers' Things</h3>
-<ul>
-<li>
-<p><strong>Lamellar</strong>: Embosses Seram Gear with missing materials to simulate <em>Laminar Armor</em> properties.</p>
-</li>
-</ul>
-<h3>Sakura Tinker</h3>
-<ul>
-<li>
-<p><strong>Flowerstorm</strong>: Applies custom TiCEX modifiers to conflicting materials. Also, shaders are automatically applied to <em>infinity</em> materials by default.</p>
-</li>
-</ul>
+With the change of MekaPlate as a modifier and the implementation of Fluid Transmuter, it's no longer necessary to individually prepare integration elements with mods like Tinkers' Things and SakuraTinker. Although these mods will no longer be officially supported, they can still be played in conjunction with TiCEX!
 </body>
 </html>
