@@ -1,13 +1,13 @@
-# TicEX Lua API ドキュメント
-> **対象Mod**: CC:Tweaked / Tinkers' Construct  
-> **前提条件**: モデム修飾子付きTinkers'装備 + ポケットコンピューター所持
+# TicEX Lua API Doc
+> **Target Mods**: CC:Tweaked / Tinkers' Construct  
+> **Preconditions**: Tinkers' Chestplate with modem modifier + Pocket computer
 
 ---
 
-## 📘 概要
-TicEXは、Tinkers' Construct製の装備に修飾子を通じてポケットコンピューターと連携し、プレイヤーの状態や行動をリアルタイムでComputerCraftに通知する拡張機能を提供します。
-
+## 📘 Overview
+TiCEX provides an extension that allows Tinkers' Construct equipment to connect with a pocket computer via modifiers, notifying ComputerCraft in real time of the player's status and actions.
 ---
+
 
 ## 📡 イベント一覧
 
