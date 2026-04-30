@@ -3,61 +3,73 @@
 > **Preconditions**: Tinkers' Chestplate with modem modifier + Pocket computer
 
 ---
+## Note: This feature is a work in progress and may undergo significant changes in the future!
+---
 
-## 📘 Overview
+## Overview
 TiCEX provides an extension that allows Tinkers' Construct equipment to connect with a pocket computer via modifiers, notifying ComputerCraft in real time of the player's status and actions.
 ---
 
+## Events
+You can retrieve these events from your pocket computer through the `os.pullEvent()` function.
 
-
-## 📡 イベント一覧
 
 ### `player_attack`
-- **説明**: プレイヤーがエンティティを攻撃した際に発火します。
-- **引数**:
-  - `attacker`: プレイヤーの情報テーブル
-  - `target`: 攻撃対象のエンティティ情報テーブル
+- **explanation**: It is triggered when a player attacks an entity.
+- **returns**:
+  - `attacker(table)`: A Player's info table
+  - `target(table)`: A target entity's info table
 
 ---
 
 ### `player_death`
-- **説明**: プレイヤーが死亡した際に発火します。
-- **引数**:
-  - `player`: 死亡したプレイヤーの情報テーブル
+- **explanation**: It is triggered when a player died.
+- **returns**:
+  - `player(table)`: Dead player's info table
 
 ---
 
 ### `player_tick`
-- **説明**: プレイヤーの毎ティックごとに発火します。
-- **引数**:
-  - `player`: プレイヤーの情報テーブル
+- **explanation**: It is triggered with every tick the player makes.
+- **returns**:
+  - `player(table)`: A Player's info table
 
 ---
 
 ### `player_hurt`
-- **説明**: プレイヤーがダメージを受けた際に発火します。
-- **引数**:
-  - `source`: ダメージを与えたエンティティの情報
-  - `player`: ダメージを受けたプレイヤーの情報
+- **explanation**: It is triggered when the player takes damage.
+- **returns**:
+  - `source(table)`: Information about the entity that dealt the damage
+  - `player(table)`: Information about players who have taken damage
 
 ---
 
 ### `player_jump`
-- **説明**: プレイヤーがジャンプした際に発火します。
-- **引数**:
-  - `player`: ジャンプしたプレイヤーの情報
+- **explanation**: It is triggered when the player jumps.
+- **returns**:
+  - `player(table)`: A Player's info table
 
 ---
 
-## 🧍 エンティティテーブル構造
 
-イベントの引数に渡されるエンティティは、以下の構造を持つLuaテーブルです：
 
-```lua
+
+```
 {
-  name = "PlayerName",
-  uuid = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
-  pos = {x, y, z},
-  getData = function
-  getProperties = function
+  name: string,
+  uuid: string,
+  pos: {x: number, y: number, z: number},
+  health: number,
+  maxHealth: number,
+  persistentData: number,
+  getPersistentData: function,
+  getProperties = function,
+  getProps = function
 }
+```
+
+|function|args|returns|description|
+|--|--|--|--|
+|getPersistentData|-|string|Retrieves the entity's persistentData.|
+|getProperties|-|table|Retrieves the function that calls the feature from the equipped Tinker tool.|
+|getProps|-|table|An alias for `getProperties`.|
