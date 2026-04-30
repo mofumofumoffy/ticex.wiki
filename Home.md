@@ -11,9 +11,6 @@ The unique material known as the `Reconstruction Core` possesses mysterious powe
 
 _This concept is an homage to a character ability from a game I love, “Neo”._
 
-## Future Features  
-See the *Future Features* section for upcoming content.
-
 ## Special Thanks  
 - krzj: For creating `zh_cn.json`  
 - Syameimaru Zheng: Supervision
