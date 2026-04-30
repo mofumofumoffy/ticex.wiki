@@ -7,8 +7,14 @@
 </li>
 <li>
 <p><strong>Sassy</strong>: Attacks always land as critical hits.</p>
+</li>
+<li>
 <p><strong>Afloat</strong>: +5 damage if mounted. The name is taken from the lyrics of the song "SURF WAX AMERICA".</p>
+</li>
+<li>
 <p><strong>Dungeon Master</strong>: +5 damage if not in sunlight. The name is taken from the lyrics of the song "IN THE GARAGE".</p>
+</li>
+<li>
 <p><strong>Unravel</strong>: Critical hits have a 30% chance of removing armor. The name is taken from the lyrics of the song "Undone-the Sweater song".</p>
 </li>
 <li>
